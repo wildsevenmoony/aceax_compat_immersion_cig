@@ -1,0 +1,11 @@
+name = "ACE3 Arsenal Extended - Immersion Cig Rewrite";
+author = "Moony";
+description = "ACE Arsenal Extended compatibility for Immersion Cig Rewrite.";
+logo = "aceax_compat_immersion_cigs.paa";
+logoOver = "aceax_compat_immersion_cigs.paa";
+picture = "aceax_compat_immersion_cigs.paa";
+tooltip = "ACEAX Compat - Immersion Cig Rewrite";
+tooltipOwned = "ACEAX Compat - Immersion Cig Rewrite";
+overview = "Adds ACE Arsenal Extended category filters for Immersion Cig Rewrite gear.";
+hideName = 0;
+hidePicture = 0;
